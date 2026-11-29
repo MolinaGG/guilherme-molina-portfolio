@@ -11,6 +11,7 @@ from content import load_catalog, import_daily
 from core import Journal, LOCAL_TZ, body_hash
 from publisher import sync
 import render_daily
+from youtube_editions import FILE_NAME, load_editions, prepare_editions
 
 ROOT=Path(__file__).resolve().parent
 
@@ -74,6 +75,15 @@ class CloudWorker:
             factory=lambda path:DurableJournal(path,checkpoint)
             preview=sync(work,self.buffer,now,preflight=self.preflight,journal_factory=factory)
             if preview['status']=='blocked':return preview
+            editions=load_editions(self.root/FILE_NAME)
+            youtube_remaining,youtube_prepared=prepare_editions(
+                state,editions,preview['planned'],work,self.store,self.preflight)
+            if youtube_prepared:
+                # Persist the revised catalog and media before any Buffer intent or write.
+                write_json(work/'catalog.json',state['catalog'])
+                write_json(work/'media.json',state['media'])
+                catalog=load_catalog(work/'catalog.json')
+                self.store.save(state)
             created=0
             sent={r['id'] for r in state['journal'] if r['status']=='sent'}
             backlog=sum(p['id'] not in sent for p in catalog)
@@ -121,6 +131,10 @@ class CloudWorker:
             result=sync(work,self.buffer,now,apply=True,preflight=self.preflight,journal_factory=factory)
             result.update(generated=created,calls_this_month=state['calls'].get(month,0))
             if not generate:result['generation_status']='disabled_zero_cost'
+            if editions:
+                youtube_ids={p['id'] for p in state['catalog'] if p.get('youtube_edition')}
+                result['youtube_posts_scheduled']=len(youtube_ids.intersection(result.get('items',()))) if result['status']=='ok' else 0
+                result['youtube_inventory_remaining']=youtube_remaining
             result['buffer_calls_this_month']=state['buffer_calls'].get(month,0)
             self.compact(state)
             state['last_result']=result

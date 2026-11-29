@@ -1,0 +1,121 @@
+[
+  {
+    "edition_id": "ipca-ritmo",
+    "title": "Inflação desacelerando não significa preços caindo",
+    "body": "Inflação desacelerando não significa preços caindo\n\nUma taxa de inflação menor ainda pode indicar preços em alta. A diferença é que a cesta, em média, encarece menos do que no período anterior. Para separar as duas coisas, eu olho primeiro o sinal da variação e depois comparo o ritmo. Esse é um ponto de partida para ler o IPCA-15 sem confundir desinflação com deflação.\n\nVídeo sobre o tema: https://www.youtube.com/watch?v=a0gHydC6JlQ\nInscreva-se no canal: https://youtube.com/@molinaInvest?sub_confirmation=1",
+    "sources": [
+      "https://www.youtube.com/watch?v=a0gHydC6JlQ"
+    ],
+    "visual_title": "Preços x ritmo",
+    "visual_lines": [
+      "Taxa positiva indica alta",
+      "Taxa menor é desaceleração",
+      "Leia o sinal antes de comparar"
+    ],
+    "source_video_id": "a0gHydC6JlQ",
+    "reviewed": true,
+    "source_reviewed_at": "2026-11-29"
+  },
+  {
+    "edition_id": "bi-grao",
+    "title": "Antes da receita no BI, defina o que é uma linha",
+    "body": "Antes da receita no BI, defina o que é uma linha\n\nEm um case técnico de receita, a primeira pergunta que eu faria não é qual visual montar. É o que cada linha representa: pedido, item, pagamento ou ajuste? Se você junta itens e pagamentos sem testar a granularidade, pode multiplicar valores sem perceber. Um teste simples é reconciliar a soma final com uma amostra de pedidos na origem.\n\nVídeo sobre o tema: https://www.youtube.com/watch?v=nl94JfYtqtE\nInscreva-se no canal: https://youtube.com/@molinaInvest?sub_confirmation=1",
+    "sources": [
+      "https://www.youtube.com/watch?v=nl94JfYtqtE"
+    ],
+    "visual_title": "O grão da receita",
+    "visual_lines": [
+      "Identifique a unidade da linha",
+      "Teste a cardinalidade da junção",
+      "Reconcilie com os pedidos de origem"
+    ],
+    "source_video_id": "nl94JfYtqtE",
+    "reviewed": true,
+    "source_reviewed_at": "2026-11-29"
+  },
+  {
+    "edition_id": "edicao-revisao",
+    "title": "IA na edição: automatize o rascunho, não a decisão",
+    "body": "IA na edição: automatize o rascunho, não a decisão\n\nUm bom teste de IA para edição é medir quanto tempo sobra depois da revisão. Se a ferramenta monta um rascunho mais rápido, mas ele exige corrigir cortes, conferir texto e ajustar o ritmo, o ganho real é a diferença no processo completo. Eu separaria as tarefas repetitivas das decisões que mudam a história.\n\nVídeo sobre o tema: https://www.youtube.com/watch?v=uVeRNlctrLw\nInscreva-se no canal: https://youtube.com/@molinaInvest?sub_confirmation=1",
+    "sources": [
+      "https://www.youtube.com/watch?v=uVeRNlctrLw"
+    ],
+    "visual_title": "IA no fluxo de edição",
+    "visual_lines": [
+      "Compare o tempo total",
+      "Conte o tempo de revisão",
+      "Preserve as decisões de narrativa"
+    ],
+    "source_video_id": "uVeRNlctrLw",
+    "reviewed": true,
+    "source_reviewed_at": "2026-11-29"
+  },
+  {
+    "edition_id": "cenarios-2027",
+    "title": "Cenários de 2027 sem depender de uma previsão só",
+    "body": "Cenários de 2027 sem depender de uma previsão só\n\nJuros, reforma tributária e IA podem afetar decisões por caminhos diferentes. Em vez de juntar tudo numa previsão, eu separaria as hipóteses e montaria cenários: o que muda se crédito, prazos de adaptação ou produtividade ficarem acima ou abaixo do esperado? O valor do exercício é identificar quais decisões mudam em cada cenário, não acertar um único número.\n\nVídeo sobre o tema: https://www.youtube.com/watch?v=-Gvenx0U9DA\nInscreva-se no canal: https://youtube.com/@molinaInvest?sub_confirmation=1",
+    "sources": [
+      "https://www.youtube.com/watch?v=-Gvenx0U9DA"
+    ],
+    "visual_title": "Planejar sem adivinhar",
+    "visual_lines": [
+      "Separe as hipóteses",
+      "Teste cenários alternativos",
+      "Identifique as decisões sensíveis"
+    ],
+    "source_video_id": "-Gvenx0U9DA",
+    "reviewed": true,
+    "source_reviewed_at": "2026-11-29"
+  },
+  {
+    "edition_id": "ipca-janelas",
+    "title": "Inflação do mês e em 12 meses não respondem à mesma pergunta",
+    "body": "Inflação do mês e em 12 meses não respondem à mesma pergunta\n\nAo ler o IPCA-15, eu anoto a janela antes de comparar números. O mês mostra a variação observada naquele recorte. A leitura acumulada em 12 meses reúne variações de vários períodos. Os dois indicadores podem andar em direções diferentes sem contradição. Comparar janelas iguais é uma forma simples de evitar uma manchete enganosa.\n\nVídeo sobre o tema: https://www.youtube.com/watch?v=a0gHydC6JlQ\nInscreva-se no canal: https://youtube.com/@molinaInvest?sub_confirmation=1",
+    "sources": [
+      "https://www.youtube.com/watch?v=a0gHydC6JlQ"
+    ],
+    "visual_title": "Mesma série, janelas diferentes",
+    "visual_lines": [
+      "Cheque o período de referência",
+      "Compare janelas iguais",
+      "Não confunda mensal e acumulado"
+    ],
+    "source_video_id": "a0gHydC6JlQ",
+    "reviewed": true,
+    "source_reviewed_at": "2026-11-29"
+  },
+  {
+    "edition_id": "bi-validacao",
+    "title": "Um case de dados vale mais quando alguém consegue conferir o número",
+    "body": "Um case de dados vale mais quando alguém consegue conferir o número\n\nPara defender um cálculo de receita, eu deixaria três pistas para quem revisa: a regra usada, o recorte e uma reconciliação pequena que possa ser refeita. O número do dashboard é a saída. Mostrar de onde ele veio e como testar exceções ajuda a transformar um gráfico em argumento verificável.\n\nVídeo sobre o tema: https://www.youtube.com/watch?v=nl94JfYtqtE\nInscreva-se no canal: https://youtube.com/@molinaInvest?sub_confirmation=1",
+    "sources": [
+      "https://www.youtube.com/watch?v=nl94JfYtqtE"
+    ],
+    "visual_title": "Receita auditável",
+    "visual_lines": [
+      "Escreva a regra de negócio",
+      "Mostre o recorte",
+      "Dê um teste que alguém refaça"
+    ],
+    "source_video_id": "nl94JfYtqtE",
+    "reviewed": true,
+    "source_reviewed_at": "2026-11-29"
+  },
+  {
+    "edition_id": "edicao-controle",
+    "title": "Como medir retrabalho ao editar vídeo com IA",
+    "body": "Como medir retrabalho ao editar vídeo com IA\n\nSe eu quisesse comparar duas formas de editar o mesmo vídeo, usaria o mesmo material e o mesmo critério de aprovação. Mediria tempo até o rascunho, minutos de revisão e quantas correções chegaram à versão final. A ideia é distinguir ganho de velocidade de simples deslocamento de trabalho para outra etapa.\n\nVídeo sobre o tema: https://www.youtube.com/watch?v=uVeRNlctrLw\nInscreva-se no canal: https://youtube.com/@molinaInvest?sub_confirmation=1",
+    "sources": [
+      "https://www.youtube.com/watch?v=uVeRNlctrLw"
+    ],
+    "visual_title": "Meça o retrabalho",
+    "visual_lines": [
+      "Compare o mesmo material",
+      "Registre tempo de revisão",
+      "Separe velocidade de qualidade"
+    ],
+    "source_video_id": "uVeRNlctrLw",
+    "reviewed": true,
+    "source_reviewed_at": "2026-11-29"
+  }
+]

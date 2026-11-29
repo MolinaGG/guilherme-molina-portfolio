@@ -62,3 +62,9 @@ O histórico recente orienta diversidade; não há automação de curtidas, come
 `python -m unittest discover -s tests -q` executa testes sem chamadas pagas ou posts reais. O cliente Buffer já agendou e releu 10 posts reais antes desta migração.
 
 Fontes: [GitHub Actions](https://docs.github.com/en/actions/concepts/billing-and-usage), [agendamentos](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule), [Buffer API](https://developers.buffer.com/guides/posts-and-scheduling.html).
+
+### Uma vaga para o Molina Invest
+
+Quando o Buffer e o diário deixam uma vaga de 18h disponível, o worker usa uma pauta revisada de `youtube-editions.json` naquele horário de São Paulo. Continuam sendo até três publicações por dia, não quatro. O texto contém o vídeo público de referência e o link de inscrição solicitado. A arte é renderizada localmente, sem geração paga. A fila já agendada nunca é alterada e uma pauta usada não é repetida.
+
+O primeiro lote tem sete pautas, para até sete vagas futuras. Quando o arquivo se esgotar, o worker conserva os posts gerais, sem inventar pautas ou republicar as mesmas. Acrescente novas pautas revisadas com identificadores inéditos, um vídeo público real já publicado no canal e três pontos para a arte. O resultado do worker informa `youtube_inventory_remaining` e `youtube_posts_scheduled`; continue verificando a entrega efetiva na fila.
